@@ -9,6 +9,7 @@
 
 ## 最新内容
 
+- [2026年12月05日 GitHub 热门项目](/github-hot/2026-12-05.html)
 - [2026年12月04日 GitHub 热门项目](/github-hot/2026-12-04.html)
 - [2026年12月02日 GitHub 热门项目](/github-hot/2026-12-02.html)
 - [2026年12月01日 GitHub 热门项目](/github-hot/2026-12-01.html)
@@ -68,4 +69,3 @@
 - [2026年10月08日 GitHub 热门项目](/github-hot/2026-10-08.html)
 - [2026年10月07日 GitHub 热门项目](/github-hot/2026-10-07.html)
 - [2026年10月06日 GitHub 热门项目](/github-hot/2026-10-06.html)
-- [2026年10月05日 GitHub 热门项目](/github-hot/2026-10-05.html)
